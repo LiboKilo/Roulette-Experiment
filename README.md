@@ -40,6 +40,8 @@ These formulas provide deterministic checks on the simulation. They do not predi
 
 ## Broader casino research
 
+[Run the Python simulation suite](experiments/README.md) — ten research profiles, 20,000 trials per configuration, repeatable seeds, CSV output, and analytical self-tests.
+
 [Read the ten-game risk assessment, findings and model limitations](CASINO-RISK-ASSESSMENT.md).
 
 Related work: [Maryland Keno](https://github.com/LiboKilo/Keno-Experimenty-Concise) · [Gemini-assisted research source](https://share.gemini.google/R7NdX4BqOX9D).
